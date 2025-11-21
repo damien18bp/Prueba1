@@ -9,7 +9,6 @@ public class Main {
         if (true){ //nunca poner if true
             System.out.println("Hello desde develop");
         }
-
         int j = 0;
         while (j < 7){
             System.out.println("j = " + j);
