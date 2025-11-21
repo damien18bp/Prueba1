@@ -10,7 +10,7 @@ public class Main {
         }
 
         int j = 0;
-        while (j < 7){
+        while (j < 10){
             System.out.println("j = " + j);
             j++;
         }
